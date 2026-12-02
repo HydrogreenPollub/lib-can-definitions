@@ -345,7 +345,6 @@ CM_ SG_ 2147483921 FIRMWARE_MINOR "Firmware minor version.";
 CM_ SG_ 2147483921 FIRMWARE_PATCH "Firmware patch version.";
 CM_ SG_ 2147483921 BUILD_ID "Build identifier (e.g. truncated git hash).";
 CM_ BO_ 2147483936 "MCU settings (received). TCU settings (received). Currently only has a PLACEHOLDER signal. Replace with real signals.";
-CM_ SG_ 2147483906 SPEED_SENSOR_PULSE_RAW "On Hydros, 1 means the accelerator switch on DIN3 is pressed.";
 CM_ BO_ 2147483913 "MCU SCADE acceleration and recuperation output voltages.";
 CM_ SG_ 2147483913 ACCELERATION_OUTPUT_VOLTAGE "SCADE acceleration output voltage.";
 CM_ SG_ 2147483913 BRAKE_OUTPUT_VOLTAGE "SCADE recuperation/brake output voltage.";
